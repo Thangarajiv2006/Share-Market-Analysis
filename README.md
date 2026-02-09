@@ -1205,15 +1205,6 @@ Remove stock from watchlist
 
 ---
 
-## License
-
-[Add appropriate license if applicable]
-
-## Support
-
-For issues and questions, please refer to the project repository or contact the development team.
-
----
 
 ## Glossary
 
